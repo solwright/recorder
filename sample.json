@@ -1,0 +1,135 @@
+[
+ {
+  "id": "short",
+  "title": "The short one",
+  "sub": "Upright",
+  "wide": false,
+  "seconds": 0,
+  "lines": [
+   {
+    "say": "If your tea comes out weak, it’s nearly always because of one thing you’re doing too early.",
+    "note": "Straight in, eyes on the lens",
+    "hold": false
+   },
+   {
+    "say": "I made the same cup ten different ways this week, same mug, same kettle, same bag, and only one change made any real difference.",
+    "note": "Count them off on your fingers",
+    "hold": false
+   },
+   {
+    "say": "So get a mug and boil the kettle.",
+    "note": "Hold the mug up",
+    "hold": false
+   },
+   {
+    "say": "Pour it the second it boils. Don’t wander off, because the hotter the water is, the more flavour you get out.",
+    "note": "Pour while you talk",
+    "hold": false
+   },
+   {
+    "say": "Now leave it alone. Don’t stir it, don’t squeeze it, don’t even look at it for four whole minutes.",
+    "note": "Hands off the mug",
+    "hold": false
+   },
+   {
+    "say": "That’s the bit everybody gets wrong, because after one minute it looks ready, and it really isn’t.",
+    "note": "Slower, like it’s a secret",
+    "hold": false
+   },
+   {
+    "say": "Then take the bag out, and don’t squash it on the side of the mug on the way.",
+    "note": "Lift it out with a spoon",
+    "hold": false
+   },
+   {
+    "say": "Milk goes in last, so you can see the colour and stop when it looks right.",
+    "note": "Pour the milk",
+    "hold": false
+   },
+   {
+    "say": "That’s it. Same bag, same kettle, and it tastes like somebody else made it.",
+    "note": "Sit back and have a sip",
+    "hold": false
+   },
+   {
+    "say": "Tell me how long you leave yours, and be honest.",
+    "note": "Raise the mug, then keep still till it stops",
+    "hold": false
+   }
+  ]
+ },
+ {
+  "id": "extra-lines",
+  "title": "The two extra lines",
+  "sub": "Upright",
+  "wide": false,
+  "seconds": 0,
+  "lines": [
+   {
+    "say": "Your tea’s weak because you’re taking the bag out too early.",
+    "note": "Another way to open it. Already holding the mug",
+    "hold": false
+   },
+   {
+    "say": "Four minutes. Set a timer if you have to.",
+    "note": "Goes in after line five",
+    "hold": false
+   }
+  ]
+ },
+ {
+  "id": "long",
+  "title": "The long one",
+  "sub": "Wide",
+  "wide": true,
+  "seconds": 0,
+  "lines": [
+   {
+    "say": "In this video I’ll make the same cup of tea two ways, so you can see what four minutes really does to it.",
+    "note": "Both mugs on the table",
+    "hold": false
+   },
+   {
+    "say": "Here’s the first one. I’m taking the bag out after a minute, like most of us do.",
+    "note": "Show the first mug",
+    "hold": true
+   },
+   {
+    "say": "And here’s the second one. Same mug, same water, but this bag’s staying in.",
+    "note": "Show the second mug",
+    "hold": true
+   },
+   {
+    "say": "Look at the colour of them next to each other. You don’t even need to taste it.",
+    "note": "Both mugs, close up",
+    "hold": true
+   },
+   {
+    "say": "So that’s the only thing I’d change. Leave it alone for four minutes, then put your milk in last.",
+    "note": "Straight down the lens",
+    "hold": false
+   },
+   {
+    "say": "Next time we’ll do coffee, which is a lot more complicated.",
+    "note": "Wave",
+    "hold": false
+   }
+  ]
+ },
+ {
+  "id": "empty-chair-upright",
+  "title": "The empty chair, upright",
+  "sub": "Ten seconds",
+  "wide": false,
+  "seconds": 10,
+  "lines": []
+ },
+ {
+  "id": "empty-chair-wide",
+  "title": "The empty chair, wide",
+  "sub": "Ten seconds",
+  "wide": true,
+  "seconds": 10,
+  "lines": []
+ }
+]
